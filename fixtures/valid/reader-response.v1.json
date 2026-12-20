@@ -1,0 +1,20 @@
+{
+  "schema": "tided.reader/v1",
+  "text": "Page 1: Revenue Summary\nUSD 540M\n",
+  "mime_type": "text/plain",
+  "source_as_of": "2026-12-19T14:30:00Z",
+  "source_as_of_basis": "reader-meta",
+  "truncated": false,
+  "sections": [
+    {
+      "id": "page-1",
+      "title": "Page 1",
+      "byte_start": 0,
+      "byte_end": 33
+    }
+  ],
+  "coverage": {
+    "text": "complete",
+    "metadata": "complete"
+  }
+}

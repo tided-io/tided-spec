@@ -1,0 +1,5 @@
+{
+  "schema": "tided.reader/v1",
+  "reader": "../escape",
+  "content_base64": "AAAA"
+}

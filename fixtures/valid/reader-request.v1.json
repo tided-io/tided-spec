@@ -1,0 +1,9 @@
+{
+  "schema": "tided.reader/v1",
+  "reader": "pdf",
+  "url": "https://example.invalid/quarterly-report.pdf",
+  "mime_type": "application/pdf",
+  "content_base64": "JVBERi0xLjQK",
+  "max_bytes": 262144,
+  "max_pages": 25
+}

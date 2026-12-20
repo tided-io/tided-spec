@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tided.io/spec/schemas/freshness/freshness-features.v1.schema.json",
+  "title": "TIDED Freshness Policy Feature Row (graphula/v1 and graphula-lookup compatible)",
+  "description": "Deterministic JSONL feature row exported by `tided features` for optional `graphula` / `graphula-lookup` 3-valued freshness and materiality evaluation (DR-006, DR-007). Unobserved dimensions MUST be encoded as JSON null, never '0'.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "circumstances", "params"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "circumstances": {
+      "type": "object",
+      "additionalProperties": {
+        "type": ["string", "null"]
+      }
+    },
+    "params": {
+      "type": "object",
+      "additionalProperties": {
+        "type": ["string", "null"],
+        "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+      }
+    },
+    "uncertainty": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+      }
+    }
+  }
+}

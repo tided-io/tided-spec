@@ -1,0 +1,20 @@
+{
+  "id": "markets/filings",
+  "circumstances": {
+    "trigger_mode": "time_based",
+    "fetch_outcome": "unchanged",
+    "robots_outcome": "explicit_allow"
+  },
+  "params": {
+    "active_now": "1",
+    "active_age_s": "900",
+    "fresh_age_s": "900",
+    "source_age_s": null,
+    "consecutive_failures": "0",
+    "stale_by_event": "0",
+    "silent": "0"
+  },
+  "uncertainty": {
+    "fresh_age_s": "5"
+  }
+}

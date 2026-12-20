@@ -1,0 +1,15 @@
+{
+  "project": { "name": "markets" },
+  "budget": { "bytes_per_fetch": "4MB", "bytes_per_read": "128KB", "tokens_per_read": 4000, "tokens_per_day": 100000 },
+  "module": [
+    {
+      "name": "prices",
+      "source": "https://example.invalid/prices.csv",
+      "schedule": "15m",
+      "shape": "raw",
+      "reader": "csv",
+      "keep_versions": 25,
+      "exposure": "structured"
+    }
+  ]
+}

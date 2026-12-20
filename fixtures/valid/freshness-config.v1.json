@@ -1,0 +1,12 @@
+{
+  "preset": "us-market",
+  "timezone": "America/New_York",
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "hours": ["09:30-16:00"],
+  "closed": ["2026-12-25"],
+  "fresh_for": "2h",
+  "hold_for": "16h",
+  "background_refresh": "6h",
+  "hold_on_transient_error": false,
+  "allow_fallback_mirror": false
+}

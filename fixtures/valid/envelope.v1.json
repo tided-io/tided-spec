@@ -1,0 +1,21 @@
+{
+  "schema": "tided.envelope/v1",
+  "uri": "tided://markets/filings/index",
+  "source": "https://example.invalid/filings.csv",
+  "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "content_type": "text/plain",
+  "fresh_as_of": "2026-12-19T15:00:00Z",
+  "source_as_of": "2026-12-19T14:45:00Z",
+  "source_as_of_basis": "reader-meta",
+  "knowable_at": "2026-12-19T15:00:00Z",
+  "freshness_tier": "fresh",
+  "stale": false,
+  "exposure": "structured",
+  "framing": "delimited",
+  "delimiter_id": "9f3a1c2e",
+  "content_altered": false,
+  "neutralized": 0,
+  "bytes": 42,
+  "tokens_estimate": 11,
+  "truncated": false
+}

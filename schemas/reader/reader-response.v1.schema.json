@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tided.io/spec/schemas/reader/reader-response.v1.schema.json",
+  "title": "TIDED External Reader Response (tided.reader/v1)",
+  "description": "JSON response written to stdout by an isolated external tided-reader-<slug> child process (DR-009).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "text", "mime_type"],
+  "properties": {
+    "schema": {
+      "const": "tided.reader/v1"
+    },
+    "text": {
+      "type": "string"
+    },
+    "mime_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_as_of": {
+      "type": "string"
+    },
+    "source_as_of_basis": {
+      "type": "string",
+      "enum": ["", "reader-meta", "last-modified", "feed-updated", "item-max", "sitemap-lastmod", "none"]
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "byte_start", "byte_end"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string" },
+          "byte_start": { "type": "integer", "minimum": 0 },
+          "byte_end": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "error": {
+      "type": "string"
+    }
+  }
+}
