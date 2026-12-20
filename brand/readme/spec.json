@@ -1,0 +1,251 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
+  "extends": "../theme.json",
+  "attribution": "footer",
+  "hero": {
+    "wordmark": "TIDED SPEC",
+    "eyebrow": "CANONICAL WIRE CONTRACTS · DRAFT 2020-12 JSON SCHEMAS",
+    "mark": {
+      "svg_file": "../hammerhead-animated.svg",
+      "preserve_colors": true,
+      "full_bleed": true,
+      "tile_from": "#75446f",
+      "tile_to": "#351333",
+      "tile_border": "#8d5d88"
+    },
+    "headline": [
+      "Open wire contracts.",
+      "Zero lock-in."
+    ],
+    "subtitle": [
+      "Versioned JSON Schemas and golden fixtures governing TIDED Core,",
+      "isolated plugins, 63-bit freshness policies, and read-only MCP."
+    ],
+    "alt": "TIDED Spec — Canonical Draft 2020-12 JSON Schemas and golden fixtures for TIDED.",
+    "chips": [
+      { "label": "Apache-2.0", "accent": "teal" },
+      { "label": "6 Schemas", "accent": "cyan" },
+      { "label": "8 Golden Fixtures", "accent": "blue" }
+    ],
+    "schematic": {
+      "title": "SCHEMA · FIXTURE · GATE",
+      "left": { "title": "SPEC", "sub": "Draft 2020" },
+      "center": { "title": "VALIDATE", "sub1": "6 valid + 2 bad", "sub2": "zero-dep py" },
+      "right": { "title": "WIRE", "sub": "plugins" },
+      "status": "8/8 fixtures pass  ·  additive v1",
+      "status_accent": "teal",
+      "status_pulse": true
+    }
+  },
+  "nav": [
+    { "label": "Ecosystem", "url": "#ecosystem", "accent": "cyan" },
+    { "label": "Schemas", "url": "#schemas", "accent": "blue" },
+    { "label": "Validate", "url": "#validate", "accent": "teal" },
+    { "label": "Design", "url": "./docs/DESIGN.md", "accent": "violet" },
+    { "label": "tided-io/tided", "url": "https://github.com/tided-io/tided", "accent": "amber" },
+    { "label": "tided-plugins", "url": "https://github.com/tided-io/tided-plugins", "accent": "coral" }
+  ],
+  "feature": {
+    "eyebrow": "VERSIONED WIRE CONTRACTS · APACHE-2.0 · DR-007 · DR-008 · DR-009",
+    "cta": "DESIGN & VERSIONING ↗",
+    "url": "./docs/DESIGN.md",
+    "title": "One schema repo shared by Core, Plugins, and Agents.",
+    "lead": "Every subprocess boundary and policy row validates against Draft 2020-12 JSON Schemas.",
+    "lead_emphasis": "Additive omitempty evolution keeps older manifests and harnesses working across upgrades.",
+    "pillars": [
+      {
+        "label": "01  READER V1",
+        "accent": "teal",
+        "lines": [
+          "Request and response",
+          "envelopes for external",
+          "tided-reader-<slug>."
+        ]
+      },
+      {
+        "label": "02  FRESHNESS",
+        "accent": "cyan",
+        "lines": [
+          "63-bit operating-window",
+          "config & null-honest",
+          "graphula/v1 features."
+        ]
+      },
+      {
+        "label": "03  ENVELOPE",
+        "accent": "blue",
+        "lines": [
+          "Provenance sha256,",
+          "fresh_as_of, budgets,",
+          "exposure=structured."
+        ]
+      },
+      {
+        "label": "04  MANIFEST",
+        "accent": "amber",
+        "lines": [
+          "Strict tided.toml",
+          "validation rejecting",
+          "unknown keys."
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "slug": "reader",
+      "eyebrow": "SCHEMAS/READER",
+      "title": "Reader Protocol (v1)",
+      "url": "./schemas/reader/reader-request.v1.schema.json",
+      "accent": "teal",
+      "lines": [
+        "reader-request.v1 & reader-response.v1 governing",
+        "tided-reader-pdf and community file extractors."
+      ],
+      "footer": "CONTRACT  ·  tided.reader/v1"
+    },
+    {
+      "slug": "freshness",
+      "eyebrow": "SCHEMAS/FRESHNESS",
+      "title": "Freshness & Bitmask (v1)",
+      "url": "./schemas/freshness/freshness-config.v1.schema.json",
+      "accent": "cyan",
+      "lines": [
+        "freshness-config.v1 & freshness-features.v1 for",
+        "63-bit operating windows and Graphula gates."
+      ],
+      "footer": "CONTRACT  ·  DR-007 · graphula/v1"
+    },
+    {
+      "slug": "envelope",
+      "eyebrow": "SCHEMAS/ENVELOPE",
+      "title": "Read Envelope & Exposure (v1)",
+      "url": "./schemas/envelope/envelope.v1.schema.json",
+      "accent": "blue",
+      "lines": [
+        "Stamped provenance envelope, budget truncation",
+        "flags, and exposure=structured raw withholding."
+      ],
+      "footer": "CONTRACT  ·  DR-008 · MCP & CLI"
+    },
+    {
+      "slug": "manifest",
+      "eyebrow": "SCHEMAS/MANIFEST",
+      "title": "Project Manifest (tided.toml)",
+      "url": "./schemas/manifest/tided-toml.v1.schema.json",
+      "accent": "amber",
+      "lines": [
+        "Declarative project, module, budget, freshness,",
+        "reader, and exposure configuration schema."
+      ],
+      "footer": "CONTRACT  ·  tided.toml v1"
+    }
+  ],
+  "blocks": {
+    "sec-eco": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "ecosystem",
+      "index": "01",
+      "eyebrow": "SHARED ACROSS REPOSITORIES",
+      "title": "Contract Ecosystem Map",
+      "meta": "ZERO INTERNAL COUPLING",
+      "accent": "cyan"
+    },
+    "spec-layers": {
+      "type": "diagram",
+      "variant": "layers",
+      "title": "HOW TIDED-SPEC CONNECTS THE OPEN ECOSYSTEM",
+      "caption": "EVERY WIRE BOUNDARY VALIDATED AGAINST DRAFT 2020-12 SCHEMAS",
+      "layers": [
+        {
+          "label": "SPECIFICATION",
+          "sub": "tided-io/tided-spec",
+          "accent": "blue",
+          "items": ["reader.v1", "freshness.v1", "envelope.v1", "tided-toml.v1"],
+          "tag": "6 SCHEMAS"
+        },
+        {
+          "label": "IMPLEMENTATIONS",
+          "sub": "Core + Isolated Plugins",
+          "accent": "cyan",
+          "items": ["tided-io/tided", "tided-io/tided-plugins", "tided-reader-pdf"],
+          "tag": "APACHE-2.0"
+        },
+        {
+          "label": "PEERS & AGENTS",
+          "sub": "External Consumers",
+          "accent": "teal",
+          "items": ["graphula", "graphula-lookup", "MCP hosts", "Local HF / Qwen"],
+          "tag": "OPEN WIRE"
+        }
+      ]
+    },
+    "sec-schemas": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "schemas",
+      "index": "02",
+      "eyebrow": "PUBLISHED SCHEMAS & GOLDEN FIXTURES",
+      "title": "Active Schema Inventory",
+      "meta": "6 SCHEMAS · 8 FIXTURES",
+      "accent": "blue"
+    },
+    "schemas-table": {
+      "type": "table",
+      "variant": "booktabs",
+      "caption": "TABLE 1 — PUBLISHED DRAFT 2020-12 JSON SCHEMAS IN TIDED-SPEC",
+      "copy_fallback": true,
+      "columns": [
+        { "label": "Schema File", "style": "mono" },
+        { "label": "Contract Scope", "style": "sans" },
+        { "label": "Fixtures", "align": "right", "style": "mono" },
+        { "label": "Status", "align": "right", "style": "status" }
+      ],
+      "rows": [
+        ["schemas/reader/reader-request.v1", "Subprocess reader request", "1 valid · 1 bad", { "text": "active", "accent": "teal" }],
+        ["schemas/reader/reader-response.v1", "Structured index + /ModDate", "1 valid", { "text": "active", "accent": "teal" }],
+        ["schemas/freshness/freshness-config.v1", "63-bit operating window config", "1 valid", { "text": "active", "accent": "teal" }],
+        ["schemas/freshness/freshness-features.v1", "Null-honest Graphula rows", "1 valid · 1 bad", { "text": "active", "accent": "teal" }],
+        ["schemas/envelope/envelope.v1", "Read provenance + exposure", "1 valid", { "text": "active", "accent": "teal" }],
+        ["schemas/manifest/tided-toml.v1", "Project tided.toml contract", "1 valid", { "text": "active", "accent": "teal" }]
+      ]
+    },
+    "sec-validate": {
+      "type": "section",
+      "variant": "split",
+      "level": 2,
+      "anchor": "validate",
+      "index": "03",
+      "eyebrow": "Zero-Dep Python Gate",
+      "title": "Validate Locally",
+      "lead": "Run hack/ci.sh to check all 6 JSON Schemas, verify 6 valid fixtures pass, confirm 2 invalid fixtures fail closed, and verify DCO sign-offs.",
+      "accent": "teal"
+    },
+    "validate-term": {
+      "type": "code",
+      "variant": "terminal",
+      "title": "sh · validate all schemas & golden fixtures (zero external deps)",
+      "status": "EXIT 0 · 8/8 CHECKS",
+      "status_accent": "teal",
+      "caption": "SESSION 1 — ZERO-DEP SCHEMA GATE · EXPAND BELOW TO COPY",
+      "copy_fallback": true,
+      "entries": [
+        { "kind": "cmd", "text": "git clone https://github.com/tided-io/tided-spec.git && cd tided-spec" },
+        { "kind": "cmd", "text": "sh hack/ci.sh", "note": "stdlib python3 + brand + DCO" },
+        { "kind": "out", "marker": "✓", "accent": "teal", "text": "6/6 valid fixtures PASS · 2/2 invalid fixtures rejected fail-closed" }
+      ]
+    },
+    "compat-note": {
+      "type": "callout",
+      "variant": "monograph",
+      "kind": "note",
+      "title": "Additive evolution with explicit version bumps on breaking changes",
+      "lines": "Optional fields evolve with omitempty semantics so existing manifests and plugins stay compatible. Breaking changes bump the schema version string. Apache-2.0 with DCO sign-off.",
+      "cta": "CONTRIBUTING ↗",
+      "url": "./CONTRIBUTING.md"
+    }
+  }
+}

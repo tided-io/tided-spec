@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="244" viewBox="0 0 860 244" fill="none">
+  <defs>
+    <linearGradient id="leftBar" x1="0" y1="0" x2="0" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f28a4a"/>
+      <stop offset="50%" stop-color="#c084c8"/>
+      <stop offset="100%" stop-color="#b87fbc"/>
+    </linearGradient>
+    <clipPath id="featureClip">
+      <rect width="860" height="244" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#featureClip)">
+    <rect width="860" height="244" fill="#1f1623"/>
+    <rect x="0" y="0" width="4" height="244" fill="url(#leftBar)"/>
+
+    <text x="28" y="34" fill="#f28a4a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">VERSIONED WIRE CONTRACTS · APACHE-2.0 · DR-007 · DR-008 · DR-009</text>
+
+    <rect x="667" y="16" width="165" height="26" rx="13" fill="#241226" stroke="#4f2c56"/>
+    <text x="749" y="33" text-anchor="middle" fill="#f28a4a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">DESIGN &amp; VERSIONING ↗</text>
+
+    <text x="28" y="66" fill="#efe9f2" font-family="Georgia, 'Times New Roman', serif" font-size="20.5" font-weight="700">One schema repo shared by Core, Plugins, and Agents.</text>
+    <text x="28" y="92" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Every subprocess boundary and policy row validates against Draft 2020-12 JSON Schemas.</text>
+    <text x="28" y="110" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Additive omitempty evolution keeps older manifests and harnesses working across upgrades.</text>
+
+    <g transform="translate(28, 128)">
+      <rect width="192" height="94" rx="10" fill="#241226" stroke="#36253c"/>
+      <rect x="1" y="1" width="190" height="3" rx="1.5" fill="#7fcf8e"/>
+      <text x="14" y="25" fill="#7fcf8e" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">01  READER V1</text>
+      <text x="14" y="47" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Request and response</text>
+      <text x="14" y="63" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">envelopes for external</text>
+      <text x="14" y="79" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">tided-reader-&lt;slug&gt;.</text>
+    </g>
+    <g transform="translate(232, 128)">
+      <rect width="192" height="94" rx="10" fill="#241226" stroke="#36253c"/>
+      <rect x="1" y="1" width="190" height="3" rx="1.5" fill="#f28a4a"/>
+      <text x="14" y="25" fill="#f28a4a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">02  FRESHNESS</text>
+      <text x="14" y="47" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">63-bit operating-window</text>
+      <text x="14" y="63" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">config &amp; null-honest</text>
+      <text x="14" y="79" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">graphula/v1 features.</text>
+    </g>
+    <g transform="translate(436, 128)">
+      <rect width="192" height="94" rx="10" fill="#241226" stroke="#36253c"/>
+      <rect x="1" y="1" width="190" height="3" rx="1.5" fill="#c084c8"/>
+      <text x="14" y="25" fill="#c084c8" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">03  ENVELOPE</text>
+      <text x="14" y="47" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Provenance sha256,</text>
+      <text x="14" y="63" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">fresh_as_of, budgets,</text>
+      <text x="14" y="79" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">exposure=structured.</text>
+    </g>
+    <g transform="translate(640, 128)">
+      <rect width="192" height="94" rx="10" fill="#241226" stroke="#36253c"/>
+      <rect x="1" y="1" width="190" height="3" rx="1.5" fill="#e0b24a"/>
+      <text x="14" y="25" fill="#e0b24a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">04  MANIFEST</text>
+      <text x="14" y="47" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Strict tided.toml</text>
+      <text x="14" y="63" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">validation rejecting</text>
+      <text x="14" y="79" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">unknown keys.</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="243" rx="14" stroke="#36253c"/>
+</svg>
