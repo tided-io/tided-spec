@@ -15,17 +15,18 @@
     "content_type": { "type": "string" },
     "binary": { "type": "boolean" },
     "fresh_as_of": { "type": "string" },
+    "last_attempt": { "type": "string" },
     "changed_since": { "type": "string" },
     "source_as_of": { "type": "string" },
     "source_as_of_basis": {
       "type": "string",
-      "enum": ["", "last-modified", "feed-updated", "item-max", "path-max", "sitemap-lastmod", "reader-meta", "none"]
+      "enum": ["", "last-modified", "feed-updated", "item-max", "path-max", "sitemap-lastmod", "reader-meta", "pdf_mod_date", "pdf_creation_date", "none"]
     },
     "knowable_at": { "type": "string" },
     "invalidated_at": { "type": "string" },
     "invalidated_by": { "type": "string" },
     "event_seq": { "type": "integer", "minimum": 0 },
-    "freshness_tier": { "type": "string", "enum": ["", "fresh", "stale_held", "missing"] },
+    "freshness_tier": { "type": "string", "enum": ["", "fresh", "stale", "stale_held", "missing"] },
     "silent": { "type": "boolean" },
     "stale": { "type": "boolean" },
     "errors": { "type": "array", "items": { "type": "string" } },

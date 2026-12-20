@@ -1,18 +1,26 @@
 {
   "id": "markets/filings",
   "circumstances": {
+    "shape": "raw",
+    "capture": "snapshot",
+    "driver": "http",
+    "stale": "false",
+    "has_errors": "false",
+    "has_changed": "false",
+    "freshness_tier": "fresh",
     "trigger_mode": "time_based",
-    "fetch_outcome": "unchanged",
-    "robots_outcome": "explicit_allow"
+    "active_now": "true",
+    "stale_by_event": "false",
+    "silent": "false"
   },
   "params": {
-    "active_now": "1",
+    "versions": "1",
+    "error_count": "0",
+    "consecutive_failures": "0",
+    "active_window_mask": "281470681775873",
     "active_age_s": "900",
     "fresh_age_s": "900",
-    "source_age_s": null,
-    "consecutive_failures": "0",
-    "stale_by_event": "0",
-    "silent": "0"
+    "source_age_s": null
   },
   "uncertainty": {
     "fresh_age_s": "5"
