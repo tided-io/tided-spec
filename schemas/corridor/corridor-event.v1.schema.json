@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tided.io/spec/schemas/corridor/corridor-event.v1.schema.json",
+  "title": "TIDED Corridor Change Event & Relocation Hint (v1)",
+  "description": "Local zero-infra corridor invalidation record (DR-007 Phase 2) and read-only 404/410 relocation hint emitted by tided corridor check and tided status -json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project", "module", "detector", "changed"],
+  "properties": {
+    "project": { "type": "string", "minLength": 1 },
+    "module": { "type": "string", "minLength": 1 },
+    "detector": { "type": "string", "enum": ["auto", "headers", "sitemap", "feed", "hub"] },
+    "changed": { "type": "boolean" },
+    "invalidated_at": { "type": "string" },
+    "invalidated_by": { "type": "string" },
+    "event_seq": { "type": "integer", "minimum": 0 },
+    "signal": { "type": "string" },
+    "relocation_hint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidate_url", "score", "detected_at"],
+      "properties": {
+        "candidate_url": { "type": "string", "minLength": 8 },
+        "score": { "type": "integer", "minimum": 0 },
+        "evidence": { "type": "array", "items": { "type": "string" } },
+        "detected_at": { "type": "string", "minLength": 20 }
+      }
+    }
+  }
+}

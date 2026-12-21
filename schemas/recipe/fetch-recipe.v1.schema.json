@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tided.io/spec/schemas/recipe/fetch-recipe.v1.schema.json",
+  "title": "TIDED Fetch Recipe & Success Criteria (v1)",
+  "description": "Persisted per-module fetch recipe (best driver, JS settle wait, selector, and verifiable success criteria) stored in runtime state.json so sweeps reuse proven fetch strategies without mutating tided.toml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["driver"],
+  "properties": {
+    "driver": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$" },
+    "render": { "type": "boolean" },
+    "render_wait": { "type": "string" },
+    "wait_selector": { "type": "string" },
+    "requires_js": { "type": "boolean" },
+    "escalated_from": { "type": "string" },
+    "criteria": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "http_status": { "type": "integer", "minimum": 100, "maximum": 599 },
+        "content_bytes": { "type": "integer", "minimum": 0 },
+        "min_bytes": { "type": "integer", "minimum": 0 },
+        "wait_selector": { "type": "string" },
+        "verified_at": { "type": "string", "minLength": 20 },
+        "consecutive_ok": { "type": "integer", "minimum": 0 },
+        "origin": { "type": "string", "enum": ["configured", "escalated_retry", "manual"] }
+      }
+    }
+  }
+}

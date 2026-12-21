@@ -14,8 +14,11 @@ PAIRS = [
     ("schemas/freshness/freshness-features.v1.schema.json", "fixtures/valid/freshness-features.v1.json", True),
     ("schemas/envelope/envelope.v1.schema.json", "fixtures/valid/envelope.v1.json", True),
     ("schemas/manifest/tided-toml.v1.schema.json", "fixtures/valid/tided-toml.v1.json", True),
+    ("schemas/recipe/fetch-recipe.v1.schema.json", "fixtures/valid/fetch-recipe.v1.json", True),
+    ("schemas/corridor/corridor-event.v1.schema.json", "fixtures/valid/corridor-event.v1.json", True),
     ("schemas/reader/reader-request.v1.schema.json", "fixtures/invalid/reader-request-bad-slug.json", False),
     ("schemas/freshness/freshness-features.v1.schema.json", "fixtures/invalid/freshness-features-bad-param.json", False),
+    ("schemas/recipe/fetch-recipe.v1.schema.json", "fixtures/invalid/fetch-recipe-bad-driver.json", False),
 ]
 
 

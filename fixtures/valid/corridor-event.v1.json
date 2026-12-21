@@ -1,0 +1,16 @@
+{
+  "project": "demo",
+  "module": "releases",
+  "detector": "sitemap",
+  "changed": true,
+  "invalidated_at": "2026-12-21T15:05:00Z",
+  "invalidated_by": "corridor:sitemap",
+  "event_seq": 3,
+  "signal": "lastmod advanced to 2026-12-21T15:04:00Z",
+  "relocation_hint": {
+    "candidate_url": "https://example.com/releases/v2",
+    "score": 82,
+    "evidence": ["basename_stem_match", "sitemap_match"],
+    "detected_at": "2026-12-21T15:05:00Z"
+  }
+}

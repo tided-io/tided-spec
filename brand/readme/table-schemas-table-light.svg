@@ -1,49 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="352" viewBox="0 0 860 352" fill="none">
-  <rect x="0.5" y="0.5" width="859" height="351" rx="10" fill="#ffffff" stroke="#e3e4e8" stroke-opacity="0.55"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="436" viewBox="0 0 860 436" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="435" rx="10" fill="#ffffff" stroke="#e3e4e8" stroke-opacity="0.55"/>
   <g transform="translate(20, 16)">
     <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#1b1523" stroke-opacity="0.72" stroke-width="1.5"/>
     <rect x="0" y="0" width="32" height="2" fill="#b33505"/>
     <text x="0.0" y="24" text-anchor="start" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">SCHEMA FILE</text>
-    <text x="357.0" y="24" text-anchor="start" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">CONTRACT SCOPE</text>
-    <text x="729.0" y="24" text-anchor="end" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">FIXTURES</text>
+    <text x="352.0" y="24" text-anchor="start" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">CONTRACT SCOPE</text>
+    <text x="731.0" y="24" text-anchor="end" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">FIXTURES</text>
     <text x="820.0" y="24" text-anchor="end" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">STATUS</text>
     <line x1="0" y1="35.5" x2="820" y2="35.5" stroke="#c4c6cc" stroke-width="1"/>
     <text x="0.0" y="62" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/reader/reader-request.v1</text>
-    <text x="357.0" y="62" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Subprocess reader request</text>
-    <text x="729.0" y="62" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid · 1 bad</text>
+    <text x="352.0" y="62" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Subprocess reader request</text>
+    <text x="731.0" y="62" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid · 1 bad</text>
     <circle cx="767.2" cy="58.5" r="3" fill="#2a6334"/>
     <text x="820.0" y="62" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
     <line x1="0" y1="78.5" x2="820" y2="78.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
     <text x="0.0" y="104" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/reader/reader-response.v1</text>
-    <text x="357.0" y="104" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Structured index + /ModDate</text>
-    <text x="729.0" y="104" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
+    <text x="352.0" y="104" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Structured index + /ModDate</text>
+    <text x="731.0" y="104" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
     <circle cx="767.2" cy="100.5" r="3" fill="#2a6334"/>
     <text x="820.0" y="104" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
     <line x1="0" y1="120.5" x2="820" y2="120.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
     <text x="0.0" y="146" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/freshness/freshness-config.v1</text>
-    <text x="357.0" y="146" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">63-bit operating window config</text>
-    <text x="729.0" y="146" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
+    <text x="352.0" y="146" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">63-bit operating window config</text>
+    <text x="731.0" y="146" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
     <circle cx="767.2" cy="142.5" r="3" fill="#2a6334"/>
     <text x="820.0" y="146" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
     <line x1="0" y1="162.5" x2="820" y2="162.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
     <text x="0.0" y="188" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/freshness/freshness-features.v1</text>
-    <text x="357.0" y="188" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Null-honest Graphula rows</text>
-    <text x="729.0" y="188" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid · 1 bad</text>
+    <text x="352.0" y="188" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Null-honest Graphula rows</text>
+    <text x="731.0" y="188" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid · 1 bad</text>
     <circle cx="767.2" cy="184.5" r="3" fill="#2a6334"/>
     <text x="820.0" y="188" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
     <line x1="0" y1="204.5" x2="820" y2="204.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
     <text x="0.0" y="230" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/envelope/envelope.v1</text>
-    <text x="357.0" y="230" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Read provenance + exposure</text>
-    <text x="729.0" y="230" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
+    <text x="352.0" y="230" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Read provenance + exposure</text>
+    <text x="731.0" y="230" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
     <circle cx="767.2" cy="226.5" r="3" fill="#2a6334"/>
     <text x="820.0" y="230" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
     <line x1="0" y1="246.5" x2="820" y2="246.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
     <text x="0.0" y="272" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/manifest/tided-toml.v1</text>
-    <text x="357.0" y="272" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Project tided.toml contract</text>
-    <text x="729.0" y="272" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
+    <text x="352.0" y="272" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Project tided.toml + auth/fallback</text>
+    <text x="731.0" y="272" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
     <circle cx="767.2" cy="268.5" r="3" fill="#2a6334"/>
     <text x="820.0" y="272" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
-    <line x1="0" y1="288.75" x2="820" y2="288.75" stroke="#1b1523" stroke-opacity="0.72" stroke-width="1.5"/>
-    <text x="0" y="310" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">TABLE 1 — PUBLISHED DRAFT 2020-12 JSON SCHEMAS IN TIDED-SPEC</text>
+    <line x1="0" y1="288.5" x2="820" y2="288.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="314" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/recipe/fetch-recipe.v1</text>
+    <text x="352.0" y="314" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Persisted fetch recipe &amp; criteria</text>
+    <text x="731.0" y="314" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid · 1 bad</text>
+    <circle cx="767.2" cy="310.5" r="3" fill="#2a6334"/>
+    <text x="820.0" y="314" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
+    <line x1="0" y1="330.5" x2="820" y2="330.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="356" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">schemas/corridor/corridor-event.v1</text>
+    <text x="352.0" y="356" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Corridor invalidation &amp; 404 hint</text>
+    <text x="731.0" y="356" text-anchor="end" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1 valid</text>
+    <circle cx="767.2" cy="352.5" r="3" fill="#2a6334"/>
+    <text x="820.0" y="356" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">active</text>
+    <line x1="0" y1="372.75" x2="820" y2="372.75" stroke="#1b1523" stroke-opacity="0.72" stroke-width="1.5"/>
+    <text x="0" y="394" fill="#635e6b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">TABLE 1 — PUBLISHED DRAFT 2020-12 JSON SCHEMAS IN TIDED-SPEC</text>
   </g>
 </svg>

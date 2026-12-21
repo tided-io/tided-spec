@@ -55,7 +55,18 @@
           "keep_raw": { "type": "boolean" },
           "exposure": { "type": "string", "enum": ["default", "structured"] },
           "freshness": { "type": "object" },
-          "news": { "type": "object" }
+          "news": { "type": "object" },
+          "headers_env": {
+            "type": "object",
+            "additionalProperties": { "type": "string", "pattern": "^[A-Z_][A-Z0-9_]{0,127}$" }
+          },
+          "fallback_drivers": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$" }
+          },
+          "fallback_render_wait": { "type": "string" },
+          "wait_selector": { "type": "string" },
+          "min_content_bytes": { "type": "integer", "minimum": 0 }
         }
       }
     }

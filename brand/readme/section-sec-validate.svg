@@ -6,7 +6,7 @@
     <text x="0" y="21" fill="#7fcf8e" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.1">03  ·  ZERO-DEP PYTHON GATE</text>
     <text x="0" y="50" fill="#efe9f2" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">Validate Locally</text>
     <line x1="284" y1="12" x2="284" y2="62" stroke="#36253c" stroke-width="1"/>
-    <text x="304" y="28" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Run hack/ci.sh to check all 6 JSON Schemas, verify 6 valid fixtures pass, confirm 2</text>
+    <text x="304" y="28" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Run hack/ci.sh to check all 8 JSON Schemas, verify 8 valid fixtures pass, confirm 3</text>
     <text x="304" y="47" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">invalid fixtures fail closed, and verify DCO sign-offs.</text>
   </g>
 </svg>

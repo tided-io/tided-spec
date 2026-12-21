@@ -1,0 +1,17 @@
+{
+  "driver": "cdp",
+  "render": false,
+  "render_wait": "1500ms",
+  "wait_selector": "#hydrated",
+  "requires_js": true,
+  "escalated_from": "http:thin_spa_shell",
+  "criteria": {
+    "http_status": 200,
+    "content_bytes": 4096,
+    "min_bytes": 256,
+    "wait_selector": "#hydrated",
+    "verified_at": "2026-12-21T15:00:00Z",
+    "consecutive_ok": 4,
+    "origin": "escalated_retry"
+  }
+}
