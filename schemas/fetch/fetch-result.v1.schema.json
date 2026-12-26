@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tided.io/spec/schemas/fetch/fetch-result.v1.schema.json",
+  "title": "TIDED Typed Fetch Result (v1)",
+  "description": "The object `tided fetch <url> -json` prints for a success and for a failure alike: what happened (`outcome`, `status`, `reason`), the one next step (`next`), and under `-auto` each step taken (`hops`). An external `tided-driver-<slug>` answers with the same `files`, `final_url`, `content_type`, `status` and `error` fields; the keeper sets the typed fields from them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "outcome",
+    "driver",
+    "next"
+  ],
+  "properties": {
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "fetched",
+        "unchanged",
+        "incomplete",
+        "failed_retryable",
+        "failed_permanent",
+        "failed_config"
+      ]
+    },
+    "status": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 599,
+      "description": "HTTP status of the page, when one was read."
+    },
+    "reason": {
+      "type": "string",
+      "enum": [
+        "auth_required",
+        "forbidden",
+        "not_found",
+        "gone",
+        "legal_block",
+        "http_client_error",
+        "timeout",
+        "too_early",
+        "rate_limited",
+        "server_error",
+        "dns_failure",
+        "connection_failed",
+        "tls_failure",
+        "robots_disallow",
+        "robots_unreachable",
+        "crawl_delay_over_limit",
+        "redirect_refused",
+        "blocked_host",
+        "too_large",
+        "no_browser",
+        "driver_unavailable",
+        "invalid_request",
+        "render_failed",
+        "thin_spa_shell",
+        "empty_body",
+        "content_type_mismatch",
+        "below_min_bytes",
+        "unclassified"
+      ]
+    },
+    "retry_after_s": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "error": {
+      "type": "string",
+      "description": "Text for a person. Decide from outcome and reason."
+    },
+    "driver": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$",
+      "description": "What produced the result: http, chrome, or an external driver slug."
+    },
+    "next": {
+      "type": "string",
+      "pattern": "^(done|render|driver:[a-z0-9][a-z0-9_-]{0,31}|auto|discover_surface|relocate|wait|retry|reader:pdf|reshape:raw|fix_config|stop)$"
+    },
+    "next_command": {
+      "type": "string"
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "content",
+          "mime_type"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string",
+            "description": "base64"
+          },
+          "mime_type": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "final_url": {
+      "type": "string"
+    },
+    "content_type": {
+      "type": "string"
+    },
+    "raw_bytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "not_modified": {
+      "type": "boolean"
+    },
+    "etag": {
+      "type": "string"
+    },
+    "last_modified": {
+      "type": "string"
+    },
+    "source_as_of": {
+      "type": "string"
+    },
+    "source_as_of_basis": {
+      "type": "string"
+    },
+    "reader_truncated": {
+      "type": "boolean"
+    },
+    "signals": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_content_type": {
+          "type": "string"
+        },
+        "html": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visible_text_bytes",
+            "link_count",
+            "script_count"
+          ],
+          "properties": {
+            "visible_text_bytes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "link_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "script_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "robots_policy": {
+      "type": "string",
+      "enum": [
+        "",
+        "operator_opt_out"
+      ]
+    },
+    "crawl_delay_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "step",
+          "elapsed_ms"
+        ],
+        "properties": {
+          "step": {
+            "type": "string",
+            "enum": [
+              "fetch",
+              "decide",
+              "probe"
+            ]
+          },
+          "driver": {
+            "type": "string"
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "fetched",
+              "unchanged",
+              "incomplete",
+              "failed_retryable",
+              "failed_permanent",
+              "failed_config"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "auth_required",
+              "forbidden",
+              "not_found",
+              "gone",
+              "legal_block",
+              "http_client_error",
+              "timeout",
+              "too_early",
+              "rate_limited",
+              "server_error",
+              "dns_failure",
+              "connection_failed",
+              "tls_failure",
+              "robots_disallow",
+              "robots_unreachable",
+              "crawl_delay_over_limit",
+              "redirect_refused",
+              "blocked_host",
+              "too_large",
+              "no_browser",
+              "driver_unavailable",
+              "invalid_request",
+              "render_failed",
+              "thin_spa_shell",
+              "empty_body",
+              "content_type_mismatch",
+              "below_min_bytes",
+              "unclassified"
+            ]
+          },
+          "status": {
+            "type": "integer",
+            "minimum": 100,
+            "maximum": 599
+          },
+          "content_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "by": {
+            "type": "string",
+            "enum": [
+              "graph",
+              "table"
+            ]
+          },
+          "action": {
+            "type": "string"
+          },
+          "missing": {
+            "type": "string"
+          },
+          "robots_outcome": {
+            "type": "string"
+          },
+          "feed_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sitemap_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "note": {
+            "type": "string"
+          },
+          "elapsed_ms": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "url",
+          "kind"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "recommended_shape": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

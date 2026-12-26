@@ -1,0 +1,7 @@
+{
+  "outcome": "failed_config",
+  "reason": "invalid_request",
+  "error": "ftp://example.org/x: unsupported URL scheme or host",
+  "driver": "http",
+  "next": "fix_config"
+}

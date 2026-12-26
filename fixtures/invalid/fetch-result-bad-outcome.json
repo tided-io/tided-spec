@@ -1,0 +1,55 @@
+{
+  "outcome": "blocked",
+  "status": 403,
+  "reason": "forbidden",
+  "error": "https://example.org/app: HTTP 403",
+  "driver": "http",
+  "next": "discover_surface",
+  "next_command": "tided discover -mode surface 'https://example.org/app'",
+  "crawl_delay_ms": 0,
+  "signals": {
+    "source_content_type": "text/html",
+    "html": {
+      "visible_text_bytes": 12,
+      "link_count": 0,
+      "script_count": 2
+    }
+  },
+  "hops": [
+    {
+      "step": "fetch",
+      "driver": "http",
+      "outcome": "failed_permanent",
+      "reason": "forbidden",
+      "status": 403,
+      "content_bytes": 0,
+      "elapsed_ms": 41
+    },
+    {
+      "step": "decide",
+      "by": "table",
+      "missing": "feed_count",
+      "elapsed_ms": 0
+    },
+    {
+      "step": "probe",
+      "robots_outcome": "explicit_allow",
+      "feed_count": 0,
+      "sitemap_count": 1,
+      "elapsed_ms": 120
+    },
+    {
+      "step": "decide",
+      "by": "table",
+      "action": "run_surface",
+      "elapsed_ms": 0
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://example.org/sitemap.xml",
+      "kind": "sitemap",
+      "recommended_shape": "links"
+    }
+  ]
+}
