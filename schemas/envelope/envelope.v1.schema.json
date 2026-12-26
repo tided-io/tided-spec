@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://tided.io/spec/schemas/envelope/envelope.v1.schema.json",
-  "title": "TIDED Read Envelope (v1 + additive DR-007/DR-008 fields)",
+  "title": "TIDED Read Envelope (v1 + additive DR-007/DR-008/DR-011 fields)",
   "description": "Bounded read response envelope returned by `tided read`, `tided_read`, and `resources/read`.",
   "type": "object",
   "additionalProperties": false,
@@ -27,6 +27,7 @@
     "invalidated_by": { "type": "string" },
     "event_seq": { "type": "integer", "minimum": 0 },
     "freshness_tier": { "type": "string", "enum": ["", "fresh", "stale", "stale_held", "missing"] },
+    "robots_policy": { "type": "string", "enum": ["", "operator_opt_out"] },
     "silent": { "type": "boolean" },
     "stale": { "type": "boolean" },
     "errors": { "type": "array", "items": { "type": "string" } },
