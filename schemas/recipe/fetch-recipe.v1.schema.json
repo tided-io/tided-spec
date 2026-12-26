@@ -23,7 +23,7 @@
         "wait_selector": { "type": "string" },
         "verified_at": { "type": "string", "minLength": 20 },
         "consecutive_ok": { "type": "integer", "minimum": 0 },
-        "origin": { "type": "string", "enum": ["configured", "escalated_retry", "manual"] }
+        "origin": { "type": "string", "enum": ["configured", "escalated_retry", "render_checked", "manual"] }
       }
     }
   }
